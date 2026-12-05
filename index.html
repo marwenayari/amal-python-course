@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أوراق عمل بايثون – الصف الأول متوسط</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f4fb;--card:#fff;--tx:#241b3a;--pr:#6a3fc4;--pk:#d6247a;--ok:#1a8f4d;--no:#c62d3a;--soft:#ece6fa;--bd:#d9d0f0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#17131f;--card:#241e33;--tx:#f1ecfb;--pr:#a78bfa;--pk:#f472b6;--ok:#4ade80;--no:#f87171;--soft:#322a47;--bd:#463b63}}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.8}
+.w{max-width:820px;margin:auto;padding:12px}
+.hero{background:linear-gradient(135deg,#6a3fc4,#d6247a);color:#fff;border-radius:20px;text-align:center;padding:18px 12px;margin:8px 0;box-shadow:0 6px 18px rgba(106,63,196,.35)}
+.hero h1{margin:0;font-size:1.7rem;color:#fff}
+.hero p{margin:4px 0 0;font-size:1.05rem}
+.lh{background:linear-gradient(90deg,var(--pr),var(--pk));color:#fff;border-radius:14px;padding:8px 14px;font-size:1.25rem;margin:8px 0;text-align:center}
+ul.l,ol.l{margin:6px 0;padding:0;list-style:none;counter-reset:n}
+ul.l li,ol.l li{background:var(--soft);border-radius:10px;padding:6px 40px 6px 12px;margin:5px 0;position:relative}
+ul.l li:before{content:"⭐";position:absolute;right:11px}
+ul.l li.y:before{content:"✅"}
+ul.l li.x:before{content:"❌"}
+ul.l li.w:before{content:"⚠️"}
+ol.l li{counter-increment:n}
+ol.l li:before{content:counter(n);position:absolute;right:8px;top:7px;width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:var(--pr);color:#fff;font-size:.95rem}
+.sg{margin-top:16px;font-size:1.1rem}
+.sg b{color:var(--pr);font-size:1.4rem}
+.nm{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:6px 0}
+input{font:inherit;padding:6px 10px;border-radius:10px;border:2px solid var(--bd);background:var(--card);color:var(--tx)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:6px 0}
+.tabs button,.sub button{font:inherit;border:0;border-radius:12px;padding:8px 12px;background:var(--soft);color:var(--tx);cursor:pointer;white-space:nowrap}
+.tabs button.on,.sub button.on{background:var(--pr);color:#fff}
+.sub{display:flex;gap:6px;margin:6px 0}
+.c{background:var(--card);border:2px solid var(--bd);border-right:10px solid var(--pk);border-radius:16px;padding:12px 16px;margin:14px 0;box-shadow:0 3px 10px rgba(106,63,196,.12)}
+.c h3{margin:0 0 6px;color:var(--pr);font-size:1.2rem}
+.c p{margin:4px 0}
+code{direction:ltr;unicode-bidi:embed;background:var(--soft);padding:1px 6px;border-radius:6px;font-family:Consolas,monospace}
+pre{direction:ltr;text-align:left;background:#1f1b2e;color:#e8e2ff;padding:10px;border-radius:10px;overflow-x:auto;margin:6px 0}
+.fl{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:8px 0}
+.fl b{background:var(--pr);color:#fff;padding:6px 12px;border-radius:12px;font-weight:normal}
+.fl i{font-style:normal;color:var(--pk);font-size:1.3rem}
+svg{max-width:100%;height:auto;display:block;margin:6px auto}
+.q{background:var(--card);border:2px solid var(--bd);border-radius:14px;padding:10px 14px;margin:10px 0}
+.q.good{border-color:var(--ok)}.q.bad{border-color:var(--no)}
+.q p{margin:0 0 6px;font-weight:bold}
+.o{display:block;width:100%;text-align:start;font:inherit;margin:4px 0;padding:8px 12px;border-radius:10px;border:2px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+.o.s{border-color:var(--pr);background:var(--soft)}
+.o.ok{border-color:var(--ok);background:var(--ok);color:#fff}
+.o.no{border-color:var(--no);background:var(--no);color:#fff}
+.go{display:block;margin:14px auto;font:inherit;font-size:1.1rem;border:0;border-radius:14px;padding:10px 28px;background:var(--pk);color:#fff;cursor:pointer}
+.cert{border:8px double var(--pk);border-radius:22px;background:linear-gradient(160deg,var(--card),var(--soft));text-align:center;padding:22px 14px;margin:16px 0}
+.cert h2{color:var(--pr);margin:4px 0;font-size:1.6rem}
+.cert .sc{font-size:2.2rem;color:var(--pk);font-weight:bold}
+.try{background:var(--soft);border-radius:12px;padding:8px 12px;margin:10px 0}
+html:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1026;--card:#161c46;--tx:#f3f5ff;--pr:#8f7cf5;--pk:#ffd166;--ok:#3ddc84;--no:#ff4d6d;--soft:#232b66;--bd:#2c3470}
+body{font-family:'Tajawal',Tahoma,Arial,sans-serif;font-size:17px;background:radial-gradient(1100px 600px at 70% -10%,#262070 0%,#0b1026 60%) fixed,#0b1026}
+.hero{background:linear-gradient(135deg,#262070,#161c46);border:1px solid var(--bd);box-shadow:none}
+.hero h1{font-weight:800}
+input{background:#10153a}
+.tabs button.on,.sub button.on{background:var(--pk);color:#161a3a;font-weight:800}
+.go{background:var(--pk);color:#161a3a;font-weight:800}
+.lh{background:#1d2462;border:1px solid var(--bd);color:var(--pk);font-weight:800}
+.c{border-right-color:var(--pk)}
+.c h3{color:var(--pk)}
+.fl b{background:#2a3068}
+ol.l li:before{background:var(--pk);color:#161a3a;font-weight:800}
+.c svg [fill="#6a3fc4"]{fill:#b9adff}
+.c svg [fill="#d6247a"]{fill:#ff8fb8}
+.o{background:#1a2156;color:var(--tx);display:flex;align-items:center;gap:10px;min-height:54px;font-size:1.05rem;font-weight:500}
+.o:hover:not(:disabled){border-color:#4cc9f0}
+.o.ok{background:rgba(61,220,132,.2);border-color:var(--ok);color:var(--tx)}
+.o.no{background:rgba(255,77,109,.18);border-color:var(--no);color:var(--tx)}
+.o .lt{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#2a3068;font-weight:800}
+.qtop{display:flex;justify-content:space-between;align-items:center;font-weight:800}
+.qtop .sc{background:#1d2462;border-radius:99px;padding:2px 14px;color:var(--pk)}
+.pbar{height:10px;background:#1d2462;border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar i{display:block;height:100%;background:linear-gradient(90deg,#ffd166,#ffb347);border-radius:99px;transition:width .4s}
+.qt{font-size:1.25rem;font-weight:800;margin-bottom:10px}
+.fb{border-radius:14px;padding:10px 14px;margin-top:12px}
+.fb.ok{background:rgba(61,220,132,.12);border:2px solid var(--ok)}
+.fb.bad{background:rgba(255,77,109,.1);border:2px solid var(--no)}
+.cert{background:linear-gradient(160deg,#1d2462,#161c46);animation:pop .6s}
+.cert h2,.sg b{color:var(--pk)}
+.note{text-align:center;opacity:.85}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
+@media print{.tabs,.sub,.nm,.go,.hero{display:none}}
+</style>
+</head>
+<body>
+<div class="w">
+<div class="hero"><h1>🐍 أوراق عمل بايثون</h1><p>الصف الأول متوسط · وحدة البرمجة بلغة بايثون</p><p>👩‍🏫 المعلمة: <b style="color:#ffd166">أمل عسيري</b></p></div>
+<div class="nm"><label for="nm">اسمك (اختياري، يظهر على الشهادة):</label><input id="nm" placeholder="اكتبي اسمك هنا"></div>
+<div class="tabs" id="tabs"></div>
+<div class="sub"><button id="b1" class="on">📖 ورقة الشرح</button><button id="b2">✏️ ورقة العمل (10 درجات)</button></div>
+<div id="view"></div>
+</div>
+<script>
+const fl=a=>'<div class="fl">'+a.map(x=>'<b>'+x+'</b>').join('<i>◀</i>')+'</div>';
+const card=(h,t)=>'<div class="c"><h3>'+h+'</h3>'+t+'</div>';
+const ul=a=>'<ul class="l">'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const ol=a=>'<ol class="l">'+a.map(x=>'<li>'+x+'</li>').join('')+'</ol>';
+const tryit=t=>'<div class="try">✍️ <b>جرّبي بنفسك:</b> '+t+'</div>';
+const shapes='<svg viewBox="0 0 520 130" width="520" role="img" aria-label="أشكال المخطط الانسيابي"><g font-size="14" text-anchor="middle" fill="#241b3a"><rect x="10" y="20" width="100" height="40" rx="20" fill="#d9d2ea"/><text x="60" y="45">بداية / نهاية</text><polygon points="140,60 160,20 260,20 240,60" fill="#bfe3a8"/><text x="200" y="45">إدخال / إخراج</text><rect x="280" y="20" width="100" height="40" fill="#fcd2a0"/><text x="330" y="45">عملية</text><polygon points="450,15 510,40 450,65 390,40" fill="#b5cdf0"/><text x="450" y="45">قرار</text></g><g font-size="13" text-anchor="middle" fill="#6a3fc4"><text x="60" y="95">تبدأ وتنتهي</text><text x="200" y="95">استقبال وعرض</text><text x="330" y="95">عملية حسابية</text><text x="450" y="95">نعم / لا</text></g></svg>';
+const box='<svg viewBox="0 0 360 120" width="360" role="img" aria-label="المتغير صندوق"><g font-size="16" text-anchor="middle"><rect x="20" y="30" width="120" height="60" rx="8" fill="#fcd2a0" stroke="#6a3fc4" stroke-width="3"/><text x="80" y="68" fill="#241b3a">age</text><text x="250" y="45" fill="#6a3fc4">الاسم على الصندوق</text><text x="250" y="80" fill="#d6247a">القيمة داخله = 15</text></g><text x="80" y="115" font-size="13" text-anchor="middle" fill="#6a3fc4">📦 مكان في الذاكرة</text></svg>';
+const L=[
+{n:'1️⃣ ما البرنامج',
+ s:[card('🎯 ما البرنامج؟','<p>الحاسب لا يفكر وحده؛ يتبع <b>تعليمات محددة</b> بدقة. <b>المقطع البرمجي</b> هو مجموعة أوامر مكتوبة بلغة برمجة لتنفيذ مهمة معينة.</p><p>مثال: خطوات الصباح للذهاب إلى المدرسة 🏫</p>'+ol(['استيقظي','نظّفي أسنانك','توضّئي للصلاة','صلّي','تناولي فطورك','ارتدي ملابسك','اذهبي إلى المدرسة'])),
+ card('💻 كيف أكتب مقطعاً برمجياً؟','<p>الحاسب يفهم <b>لغة الآلة</b> فقط (0 و 1). لذلك نكتب بلغة <b>عالية المستوى</b> قريبة من الإنجليزية، ثم يحوّلها <b>المحوّل البرمجي (Compiler)</b> إلى لغة الآلة.</p>'+fl(['كود بايثون','المحوّل Compiler','لغة الآلة 0 1'])),
+ card('🐍 لغة بايثون','<p>لغة عالية المستوى، مفتوحة المصدر، سهلة التعلم، أنشأها <b>جيدو فان روسم</b> عام 1991. مثال: <code>print("Hello world!")</code></p>'),
+ card('🥞 الخوارزمية','<p>هي قائمة خطوات تُتبع <b>خطوة بخطوة</b> لحل مشكلة، وتكون واضحة وسهلة بلا أخطاء. مثل وصفة الفطيرة:</p>'+fl(['المدخلات 🥚🥛 (المكونات)','الخوارزمية 🥣 (خطوات الطهي)','المخرجات 🥞 (طبق شهي)'])+tryit('اكتبي خوارزمية لإعداد كوب شاي في ٥ خطوات.')),
+ card('🔷 المخطط الانسيابي','<p>رسم يمثل الخوارزمية بأشكال وأسهم تُظهر ترتيب الخطوات. تأكدي من الآتي:</p>'+ul(['أن له بداية ونهاية','أن الأسهم لا تتقاطع','أن كل الإجراءات مذكورة'])+shapes),
+ card('🪜 مراحل إنشاء البرنامج','<p>نمرّ بأربع مراحل بالترتيب:</p>'+ol(['تحديد المشكلة','كتابة الخطوات الخوارزمية بترتيب','رسم المخطط الانسيابي','كتابة البرنامج بلغة البرمجة'])),
+ card('📐 هيا نبرمج: مساحة المستطيل','<p>المساحة = الطول × العرض. الخطوات:</p>'+ol(['احصلي على العرض','احصلي على الطول','اضربي الطول في العرض','اعرضي النتيجة'])+'<p>والآن الكود:</p><pre>length=int(input())\nwidth=int(input())\narea=length*width\nprint(area)</pre>')],
+ q:[['مجموعة الأوامر المكتوبة بلغة برمجة لتنفيذ مهمة تسمى','مقطع برمجي','لعبة','صورة'],['الخوارزمية هي','خطوات تُتبع بالترتيب لحل مشكلة','حروف عشوائية','رسمة فقط'],['شكل البداية والنهاية في المخطط هو','البيضاوي','المعين','المستطيل'],['شكل القرار (نعم / لا) هو','المعين','المستطيل','متوازي الأضلاع'],['متوازي الأضلاع يمثل','المدخلات والمخرجات','العملية','القرار'],['أول مرحلة في إنشاء البرنامج','تحديد المشكلة','كتابة الكود','تشغيل البرنامج'],['لغة الآلة تتكون من','0 و 1','حروف عربية','صور'],['الأداة التي تحوّل الكود إلى لغة الآلة','المحوّل البرمجي Compiler','الطابعة','الفأرة'],['بايثون لغة برمجة عالية المستوى','صح','خطأ'],['يجب أن يحتوي المخطط الانسيابي على بداية ونهاية','صح','خطأ']]},
+{n:'2️⃣ المتغيرات والثوابت',
+ s:[card('🛠️ فتح بيئة التطوير IDLE','<p>لفتح IDLE:</p>'+ol(['اضغطي على Start','اختاري مجلد Python 3.9','اضغطي على IDLE'])+'<p>وفي النافذة:</p>'+ul(['<b>Shell</b>: تنفذ الأمر فوراً','<b>File</b>: لفتح الملفات وحفظها'])+''),
+ card('📄 إنشاء ملف وحفظه وتشغيله','<p>File ◀ <b>New File</b> لفتح محرر النصوص واكتبي <code>print("مرحباً بك في بايثون")</code></p>'+fl(['File ◀ Save','اكتبي اسم الملف','Run ◀ Run Module (F5)'])+'<p>الدالة <code>print()</code> تطبع النص على الشاشة، والنص بين علامتي تنصيص.</p>'+tryit('اطبعي الرسالتين: "أتعلم لغة بايثون" و "أحب البرمجة".')),
+ card('📦 المتغيرات','<p>المتغير مكان محجوز في الذاكرة يخزّن قيمة، وقيمته قابلة للتغيير.</p>'+box+'<pre>level=3\nscore=1200\nTotalAmount=120.50</pre><p>للمتغيرات نوعان:</p>'+ul(['<b>أعداد</b>: مثل <code>level=3</code>','<b>نصوص String</b>: بين علامتي تنصيص، مثل <code>MyName="محمد"</code>'])+''),
+ card('🏷️ أسماء المتغيرات','<p>قواعد اختيار اسم المتغير:</p><ul class="l"><li class="y">يبدأ بحرف أو شرطة سفلية _</li><li class="x">لا يبدأ برقم</li><li class="y">يحتوي حروفاً إنجليزية وأرقاماً و _ فقط</li><li class="w">حالة الحروف مهمة: <code>age</code> غير <code>AGE</code></li><li class="x">لا نستخدم الكلمات المحجوزة: print, True, while</li></ul><p>أمثلة:</p><div class="fl"><b style="background:var(--ok)">✅ age</b><b style="background:var(--ok)">✅ car_name</b><b style="background:var(--no)">❌ 2AB</b><b style="background:var(--no)">❌ True</b></div>'),
+ card('➕ تخصيص قيمة','<p>العلامة <code>=</code> تعني <b>إسناد</b> وليس "يساوي".</p><pre>x=15\ny=20\nTotal=x+y\nprint(Total)   # 35</pre>'),
+ card('💬 التعليقات','<p>تبدأ بعلامة <code>#</code> ولا ينفذها الحاسب، وتشرح الكود: <code># عيّن قيمة لاسم المتغير</code></p>')],
+ q:[['المتغير هو','مكان محجوز في الذاكرة لتخزين قيمة','أمر للطباعة','اسم ملف'],['level=3 يخزّن','عدداً','نصاً','رسماً'],['name="محمد" نوعه','نص String','عدد صحيح','منطقي'],['اسم متغير صحيح','age','2AB','True'],['العلامة = في البرمجة تعني','إسناد قيمة','يساوي رياضياً','جمع'],['نبدأ التعليق بالعلامة','#','//','"'],['يوضع النص بين','علامتي تنصيص','أقواس مربعة','لا شيء'],['x=15  y=20  Total=x+y  print(Total) تطبع','35','1520','5'],['لتشغيل المقطع المحفوظ في IDLE نختار','Run Module','Save','Exit'],['GrAdE و grade هما المتغير نفسه','خطأ','صح']]},
+{n:'3️⃣ إدخال البيانات',
+ s:[card('⌨️ دالة الإدخال input()','<p>تجعل البرنامج يتوقف وينتظر المستخدم ليكتب قيمة ثم يضغط Enter، فتُسند القيمة للمتغير.</p>'+fl(['المستخدم يكتب 10','input()','المتغير x = 10'])+'<pre>print("ادخل قيمة x:")\nx=input()\nprint("قيمة x:",x)</pre>'+tryit('اطلبي من المستخدم إدخال اسمه واحفظيه في المتغير myName.')),
+ card('🧩 أنواع البيانات','<table style="width:100%;border-collapse:collapse;text-align:center"><tr style="background:var(--soft)"><td>النوع</td><td>الاسم</td><td>مثال</td></tr><tr><td>صحيح</td><td><code>int</code></td><td><code>900000 , 12</code></td></tr><tr><td>حقيقي</td><td><code>float</code></td><td><code>3.0 , -90.5</code></td></tr><tr><td>نص</td><td><code>str</code></td><td><code>"hello"</code></td></tr><tr><td>منطقي</td><td><code>bool</code></td><td><code>True , False</code></td></tr></table>'),
+ card('🔢 الأعداد من المستخدم','<p><code>input()</code> تعيد نصاً دائماً. لإجراء عمليات حسابية حوّليه:</p><pre>x=int(input())     # عدد صحيح\ny=float(input())   # عدد عشري</pre><p>مثال جمع عددين:</p><pre>x=int(input("x: "))\ny=int(input("y: "))\nprint("المجموع:",x+y)</pre>'+tryit('اطلبي الاسم والعمر واحفظيهما في myName و myAge ثم اطبعيهما.'))],
+ q:[['الدالة المستخدمة لإدخال البيانات','input()','print()','int()'],['عند استخدام input() يقوم البرنامج بـ','الانتظار حتى يدخل المستخدم قيمة','إغلاق نفسه','حذف المتغيرات'],['نوع العدد 5.7','float','int','str'],['نوع "hello"','str','bool','float'],['نوع True','bool','int','str'],['لإدخال عدد صحيح نكتب','int(input())','str(input())','print(int)'],['لإدخال عدد عشري نكتب','float(input())','int(input())','input(float)'],['أُدخل x=10 و y=5 باستخدام int. ناتج x+y','15','105','5'],['input() تعيد القيمة كنص افتراضياً','صح','خطأ'],['نوع العدد 900000','int','float','bool']]},
+{n:'4️⃣ المعاملات في بايثون',
+ s:[card('🧮 ما المعامل؟','<p>المعامل رمز يجري عملية على المتغيرات والقيم. وله أربع فئات:</p>'+ul(['<b>رياضية</b>: للحساب','<b>إسناد</b>: لإعطاء قيمة للمتغير','<b>شرطية</b>: للمقارنة','<b>منطقية</b>: لدمج الشروط'])+''),
+ card('➗ المعاملات الرياضية','<div class="fl"><b>+ جمع</b><b>- طرح</b><b>* ضرب</b><b>/ قسمة</b><b>** أس</b></div><p>المعادلة a²+2ab+b² تُكتب: <code>x=a**2+2*a*b+b**2</code></p>'+tryit('اكتبي بلغة بايثون: ax²+bx+c')),
+ card('📥 معاملات الإسناد','<div class="fl"><b>=</b><b>+=</b><b>-=</b><b>*=</b><b>/=</b></div><pre>x=6\nx+=3\nprint(x)   # 9\nx=6\nx/=3\nprint(x)   # 2.0</pre><p><code>x+=y</code> تعني <code>x=x+y</code></p>'),
+ card('⚖️ الشرطية والمنطقية','<p>الشرطية (للمقارنة):</p>'+ul(['<code>&gt;</code> أكبر من , <code>&lt;</code> أصغر من','<code>==</code> يساوي , <code>!=</code> لا يساوي','<code>&gt;=</code> أكبر أو يساوي , <code>&lt;=</code> أصغر أو يساوي'])+'<p>المنطقية (لدمج الشروط):</p>'+ul(['<code>and</code> : يتحقق الشرطان معاً','<code>or</code> : يتحقق أحد الشرطين','<code>not</code> : عكس الشرط'])+''),
+ card('🥇 ترتيب العمليات','<p>ينفذ بايثون العمليات بهذا الترتيب:</p>'+ol(['الأقواس ( )','الأس **','الضرب * والقسمة /','الجمع + والطرح -'])+'<p>لذلك <code>2+3*4</code> = 14 وليس 20.</p>'+tryit('احسبي أولاً ثم جرّبي: <code>20*3-60*3</code> و <code>(20-4)/4</code>'))],
+ q:[['رمز الضرب','*','x','%'],['رمز الأس','**','^','//'],['ناتج 2+3*4','14','20','9'],['x=6  x+=3  تطبع','9','3','63'],['x=6  x/=3  تطبع','2.0','18','3'],['معامل المقارنة "يساوي"','==','=','!='],['المعاملات المنطقية هي','and, or, not','+, -, *','>, <, =='],['ناتج 2**3','8','6','5'],['ناتج (20-4)/4','4.0','16','5.0'],['المعامل != يعني','لا يساوي','يساوي','أكبر من']]}
+];
+L.forEach(l=>l.q=l.q.map(r=>({t:r[0],o:r.slice(1).map((x,i)=>[x,i===0]).sort(()=>Math.random()-.5)})));
+let cur=0,mode=1;const st=L.map(()=>({i:0,sc:0,p:null,done:false}));
+const $=id=>document.getElementById(id);
+function render(){
+ $('tabs').innerHTML=L.map((l,i)=>'<button class="'+(i===cur?'on':'')+'" data-i="'+i+'">'+l.n+'</button>').join('');
+ $('b1').className=mode===1?'on':'';$('b2').className=mode===2?'on':'';
+ const l=L[cur],s=st[cur];let h='';
+ if(mode===2){h=quizHTML(l,s)}else if(mode===1){h='<div class="lh">'+l.n+'</div>'+l.s.join('')+'<button class="go" data-m="2">انتقلي إلى ورقة العمل ✏️</button>';}
+ else{
+  h='<div class="lh">'+l.n+'</div><div class="c"><h3>ورقة العمل التفاعلية</h3><p>اختاري الإجابة الصحيحة لكل سؤال. لكل سؤال درجة واحدة من 10.</p></div>';
+  l.q.forEach((q,qi)=>{h+='<div class="q'+(s.done?(q.o[s.a[qi]]&&q.o[s.a[qi]][1]?' good':' bad'):'')+'"><p>'+(qi+1)+') '+q.t+'</p>'+q.o.map((o,oi)=>{let c='o';if(s.done){if(o[1])c+=' ok';else if(s.a[qi]===oi)c+=' no'}else if(s.a[qi]===oi)c+=' s';return '<button class="'+c+'" dir="auto" data-q="'+qi+'" data-o="'+oi+'">'+o[0]+'</button>'}).join('')+'</div>'});
+  if(!s.done)h+='<button class="go" id="chk">تصحيح الإجابات ✅</button>';
+  else{const sc=l.q.filter((q,qi)=>q.o[s.a[qi]]&&q.o[s.a[qi]][1]).length;const nm=$('nm').value.trim()||'الطالبة المتميزة';
+   h+='<div class="cert"><div style="font-size:3rem">🏆</div><h2>شهادة إتمام</h2><p>تشهد المعلمة بأن الطالبة</p><h2 style="color:var(--pk)">'+nm.replace(/</g,'&lt;')+'</h2><p>أتمّت بنجاح ورقة عمل <b>'+l.n.slice(3)+'</b> من وحدة البرمجة بلغة بايثون للصف الأول متوسط</p><div class="sc">'+sc+' / 10</div><p>'+(sc>=9?'ممتازة! أداء رائع 🌟':sc>=7?'جيد جداً، واصلي التقدم 👏':sc>=5?'جيد، راجعي ورقة الشرح وحاولي مجدداً 💪':'لا بأس، المحاولة بداية الإتقان 🌱')+'</p><p>شكراً لجهدك وتميّزك، ونتمنى لك مستقبلاً مشرقاً في عالم البرمجة 💜</p><p class="sg">معلمة المادة<br><b>أمل عسيري</b></p></div><button class="go" id="re">إعادة المحاولة 🔄</button>';}
+ }
+ $('view').innerHTML=h;
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.pick!==undefined){pick(+t.dataset.pick)}else if(t.id==='nx'){nextQ()}else if(t.id==='re2'){again()}else if(t.dataset.i!==undefined){cur=+t.dataset.i;render();window.scrollTo(0,0)}
+ else if(t.id==='b1'){mode=1;render()}else if(t.id==='b2'||t.dataset.m){mode=2;render();window.scrollTo(0,0)}
+ else if(t.dataset.q!==undefined&&!st[cur].done){st[cur].a[+t.dataset.q]=+t.dataset.o;render()}
+ else if(t.id==='chk'){st[cur].done=true;render()}
+ else if(t.id==='re'){st[cur]={a:{},done:false};L[cur].q.forEach(q=>q.o.sort(()=>Math.random()-.5));render();window.scrollTo(0,0)}
+});
+function quizHTML(l,s){
+ const n=l.q.length;let h='<div class="lh">'+l.n+' · ورقة العمل</div>';
+ if(s.done)return h+cert(l,s);
+ const q=l.q[s.i];
+ h+='<div class="qtop"><span>السؤال '+(s.i+1)+' من '+n+'</span><span class="sc">⭐ '+s.sc+'</span></div><div class="pbar"><i style="width:'+(s.i/n*100)+'%"></i></div><div class="c"><div class="qt">'+q.t+'</div>';
+ q.o.forEach((o,oi)=>{let c='o';if(s.p!==null){if(o[1])c+=' ok';else if(s.p===oi)c+=' no'}h+='<button class="'+c+'" dir="auto" data-pick="'+oi+'"'+(s.p!==null?' disabled':'')+'><span class="lt">'+'أبجد'[oi]+'</span><span>'+o[0]+'</span></button>'});
+ if(s.p!==null){const ok=q.o[s.p][1];h+='<div class="fb '+(ok?'ok':'bad')+'"><b>'+(ok?'🎉 أحسنتِ! إجابة صحيحة':'💡 لا بأس! الإجابة الصحيحة: '+q.o.find(o=>o[1])[0])+'</b></div><button class="go" id="nx">'+(s.i+1<n?'السؤال التالي ◀':'عرض النتيجة 🏆')+'</button>'}
+ return h+'</div>'}
+function cert(l,s){
+ const nm=($('nm').value.trim()||'الطالبة المتميزة').replace(/</g,'&lt;'),sc=s.sc;
+ return '<div class="cert"><div style="font-size:3rem">🏆</div><h2>شهادة إتمام</h2><p>تشهد المعلمة بأن الطالبة</p><h2>'+nm+'</h2><p>أتمّت بنجاح ورقة عمل <b>'+l.n.slice(3)+'</b> من وحدة البرمجة بلغة بايثون للصف الأول متوسط</p><div class="sc">'+sc+' / 10</div><p>'+(sc>=9?'ممتازة! أداء رائع 🌟':sc>=7?'جيد جداً، واصلي التقدم 👏':sc>=5?'جيد، راجعي ورقة الشرح وحاولي مجدداً 💪':'لا بأس، المحاولة بداية الإتقان 🌱')+'</p><p>شكراً لجهدك وتميّزك، ونتمنى لك مستقبلاً مشرقاً في عالم البرمجة 💜</p><p class="sg">معلمة المادة<br><b>أمل عسيري</b></p></div><p class="note">📸 خذي لقطة شاشة للشهادة وأرسليها لمعلمتك</p><button class="go" id="re2">إعادة المحاولة 🔄</button>'}
+function pick(i){const s=st[cur];if(s.p!==null)return;s.p=i;if(L[cur].q[s.i].o[i][1])s.sc++;render()}
+function nextQ(){const s=st[cur];s.p=null;s.i++;if(s.i>=L[cur].q.length)s.done=true;render();window.scrollTo(0,0)}
+function again(){st[cur]={i:0,sc:0,p:null,done:false};L[cur].q.forEach(q=>q.o.sort(()=>Math.random()-.5));render();window.scrollTo(0,0)}
+render();
+</script>
+</body>
+</html>
